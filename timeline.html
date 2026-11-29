@@ -483,7 +483,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a href="oakland.html">Oakland County</a><a class="here" aria-current="page" href="timeline.html">CWA Pattern Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>CWA Pattern — Michigan Communities vs. Data Center Developers <span class="cwa-badge">CARLISLE/WORTMAN ASSOCIATES</span></h1>
   <p class="subtitle">When each community was approached, who CWA placed as planner, and how each case unfolded. Hover events for full detail — click a dot to pin the card open and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-11-22 (Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-11-29 (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
 </div>
 
 <div class="view-switch" role="tablist" aria-label="Timeline view">
@@ -797,6 +797,14 @@ const COMMUNITIES = [
     "detail": "With the application undocketed on Aug 18, the State Tax Commission's remaining 2026 meetings are Oct 20, Nov 17, and Dec 15 — the last explicitly designated \"Exemption Appeals.\" Oct 20 is the earliest realistic decision window for Oracle's $43.1B certificate, with the Aug 12 hearing-falsification objection now sitting in the file for two-plus months first. If the Commission grants the certificate despite the documented false hearing certification, that becomes a reviewable decision in its own right; a denial or tabling would be the first formal setback to the project's financial terms since the consent judgment.",
     "source": "https://www.michigan.gov/treasury/local/stc/state-tax-commission-meetings/2026-state-tax-commission-meeting-schedule",
     "sourceLabel": "STC 2026 meeting schedule (Oct 20, Nov 17, Dec 15 — Exemption Appeals)"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "legal",
+    "isNew": true,
+    "label": "Oracle IFEC not on State Tax Commission's Nov 17 agenda",
+    "detail": "Board had voted 5-0 on Nov 11 to reaffirm its approvals and send a corrected affidavit to the STC. The STC's last 2026 meeting is Dec 15.",
+    "source": "https://thesuntimesnews.com/saline-township-reaffirms-oracle-tax-exemption-approval-amid-legal-questions/"
    }
   ]
  },
@@ -1248,6 +1256,14 @@ const COMMUNITIES = [
     "detail": "Per Michigan Advance's Weekly Download (week of Nov 9, 2026), the University of Michigan is now conducting an archaeological review of the proposed computing-center site, citing the area's cultural/historical sensitivity -- a new procedural step, not yet an outcome.",
     "source": "https://michiganadvance.com/?p=115760",
     "sourceLabel": "Michigan Advance, Weekly Download, week of Nov 9, 2026"
+   },
+   {
+    "date": "2026-11-19",
+    "type": "developer",
+    "isNew": true,
+    "label": "U-M Regents approve Los Alamos computing center 7-1",
+    "detail": "144 acres on Textile Rd, up to 300,000 sq ft, ~$785M, plus a $5M U-M community commitment. Regent Paul Brown voted no. Township attorney authorized to pursue 'all legal means'; no suit filed as of Nov 29.",
+    "source": "https://www.wkar.org/mprn-holding/2026-11-19/u-m-regents-approve-research-computation-center-in-ypsilanti-township-which-says-it-will-sue"
    }
   ]
  },
@@ -1624,6 +1640,14 @@ const COMMUNITIES = [
     "detail": "RESOLVES the Sept 21 flagged meeting above: the data-center zoning amendment did land on that agenda. Council held the first reading of a new zoning section, Sec. 8.23 “Data Centers,” setting noise limits and generator-emission standards for the use. No second-reading/adoption date has been posted yet — watch subsequent Council agendas.",
     "source": "N/A — City of Berkley Council minutes/packet",
     "sourceLabel": "City of Berkley — City Council, Sept 21, 2026"
+   },
+   {
+    "date": "2026-11-16",
+    "type": "protection",
+    "isNew": true,
+    "label": "Council adopts Sec. 8.23 Data Centers (second reading)",
+    "detail": "Second reading held and ordinance adopted Nov 16, 2026 (city recap Nov 20; vote count not stated). Categories merged into one 'data center' use; sites with generators or ground/roof equipment must be 500-1,500 ft from sensitive and residential uses; daytime noise and tonal limits, generator vibration mitigation, decommissioning additions. This is a CWA (Masson-Minock) template site.",
+    "source": "https://berkleymi.gov/news/city-council-meeting-recap:-november-16--2026"
    }
   ],
   "syncedFrom": "oakland.html"
@@ -1833,6 +1857,22 @@ const COMMUNITIES = [
     "detail": "Recall petitions are reported filed against four of Lenox Township's five sitting trustees.",
     "sourceLabel": "News reports, Aug 2026",
     "isNew": true
+   },
+   {
+    "date": "2026-11-24",
+    "type": "legal",
+    "isNew": true,
+    "label": "Judge denies preliminary injunction; rezoning hearing can proceed",
+    "detail": "Macomb Circuit Judge Servitto denied a preliminary injunction against the rescheduled hearing, saying the notice defect 'has been cured.' Plaintiffs: Shoreline Steel Supply and Matt and Mark Phillips (atty Steve Cohen).",
+    "source": "https://www.yahoo.com/news/articles/lenox-township-rezoning-request-possible-200048540.html"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "future",
+    "isNew": true,
+    "label": "Special PC meeting: 1,402-acre rezoning hearing",
+    "detail": "Rescheduled hearing on the Lenox and Chesterfield Economic Development Alliance LLC rezoning (concept: 10 buildings ~200k sq ft each plus a substation; end user unnamed).",
+    "source": "https://www.lenox-mi.gov/AgendaCenter/ViewFile/Agenda/_12042026-809"
    }
   ]
  },
@@ -1915,6 +1955,14 @@ const COMMUNITIES = [
     "detail": "Township Hall, 3525 Byron Rd. Not an adoption vote: PC action, county planning review and a Board vote still follow.",
     "source": "https://thelivingstonpost.com/howell-township-sets-nov-17-hearing-on-data-center-ordinance/",
     "sourceLabel": "Livingston Post, Oct 30, 2026"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "community",
+    "isNew": true,
+    "label": "PC hearing on CWA HILU draft: packed hall, no vote",
+    "detail": "Mostly opposed. Chair Wayne Williams said the draft needs another legal review before it goes to the Board; no date. Board had extended the moratorium up to 6 months past its Nov 20 expiration.",
+    "source": "https://www.wilx.com/2026/11/18/howell-township-residents-speak-out-hearing-proposed-data-center-rules/"
    }
   ]
  }
