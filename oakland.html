@@ -482,7 +482,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a class="here" aria-current="page" href="oakland.html">Oakland County</a><a href="timeline.html">CWA Pattern Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>Oakland County — Data Center Watch <span class="cwa-badge" style="background:#34d399;">PROVEN vs UNPROVEN</span></h1>
   <p class="subtitle">A county-focused companion to the statewide map: what is documented (green), what is circulating unverified (red), when each fight moved, and where every municipality sits. Hover timeline events for detail — click a dot to pin the card and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-11-02 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-11-29 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
 </div>
 </div>
 
@@ -1040,6 +1040,12 @@ const COMMUNITIES = [
         alertNote: "ALPR/vendor: WXYZ reports county officials took a Motorola-paid trip before a Sept 17 vote that included up to $200K for a Motorola ALPR database.",
         source: "https://www.wxyz.com/news/local-news/investigations/oakland-county-officials-flew-to-motorola-dined-with-vendor-before-key-vote",
         sourceLabel: "WXYZ, Oct 20, 2026"
+      },
+      {
+        date: "2026-12-01", type: "surveillance", isNew: true,
+        label: "Sheriff's free Flock drone trial ends; no paid contract; Parks drop Flock plate readers",
+        detail: "Per WXYZ 7 Investigators (Nov 5): Sheriff's Office sent notice in early Aug ending the 'Project Prove It' free drone trial effective Dec 1, 2026 and will not pursue the paid contract (up to $2.5M); County Parks will not renew Flock license plate cameras. This supersedes earlier 'extension vote expected in Dec' notes. Prosecutor's charging decision on the ex-employee's 58+ immigration-related Flock searches (referred Nov 5) not yet reported.",
+        source: "https://www.wxyz.com/news/local-news/investigations/oakland-county-sheriffs-office-rejects-flock-safety-drone-contract-parks-drop-license-plate-readers", sourceLabel: "WXYZ, Nov 5, 2026"
       }
     ]
   },
@@ -1249,6 +1255,13 @@ const COMMUNITIES = [
         detail: "4695 Grange Hall Rd, Holly, MI.",
         source: "https://grovelandmi.gov/events/", sourceLabel: "Groveland Township — event calendar",
         packetChecked: true
+      },
+      {
+        date: "2026-11-30", type: "meeting", isNew: true,
+        label: "PC public hearing: data-center zoning amendment (per public notice)",
+        detail: "PC public hearing on a data-center zoning amendment listed for Mon Nov 30, 2026 (Siting Radar, from public notice; not independently confirmed).",
+        alertNote: "PC hearing tonight on a data-center zoning amendment (from public notice, not independently confirmed).",
+        source: "https://sitingradar.com/data-center-moratoria", sourceLabel: "Siting Radar (public-notice log)"
       }
     ]
   },
@@ -1306,6 +1319,12 @@ const COMMUNITIES = [
         label: "Next Planning Commission meeting: Oct 7, 2026 (est.)",
         detail: "Computed from the stated recurring pattern (1st Wednesday of each month, 6:00 PM); no specific October agenda posted yet as of Sept 13, 2026.",
         source: "https://www.pontiac.mi.us/government/boards___commissions/planning_commission/index.php", sourceLabel: "City of Pontiac — Planning Commission page"
+      },
+      {
+        date: "2026-11-10", type: "surveillance", isNew: true,
+        label: "Council votes 4-2 against pausing Flock",
+        detail: "Council rejected a pause on Flock cameras 4-2 (Jackson and Jones voted for the pause). MLive via Yahoo, Nov 12; vote date inferred from 'Tuesday'.",
+        source: "https://www.yahoo.com/news/us/articles/pontiac-rejects-pause-flock-cameras-110115287.html", sourceLabel: "MLive via Yahoo, Nov 12, 2026"
       }
     ]
   },
@@ -1531,6 +1550,12 @@ const COMMUNITIES = [
         alertNote: "Data-center ordinance (Sec. 8.23) second reading was not on the Oct 19 agenda. Still pending; next regular Council meeting Nov 16.",
         source: "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7419,plainText=false)",
         sourceLabel: "City of Berkley, Oct 19, 2026 Council agenda (CivicClerk)"
+      },
+      {
+        date: "2026-11-16", type: "protection", isNew: true,
+        label: "Council adopts Sec. 8.23 Data Centers (second reading)",
+        detail: "RESOLVED: Council held the second reading and ADOPTED Sec. 8.23 Data Centers on Nov 16, 2026 (city recap, Nov 20; vote count not stated). Changes since first reading: large/small/accessory categories merged into one 'data center' use; sites with generators or ground/roof equipment must be 500-1,500 ft from sensitive and residential uses; daytime noise and tonal limits, generator vibration mitigation, decommissioning additions.",
+        source: "https://berkleymi.gov/news/city-council-meeting-recap:-november-16--2026", sourceLabel: "City of Berkley recap, Nov 20, 2026"
       }
     ]
   },
@@ -1585,6 +1610,12 @@ const COMMUNITIES = [
         label: "Next Planning Commission meeting: Oct 13, 2026, 6:00 PM (est.)",
         detail: "Computed from the Commission's stated recurring pattern (2nd Tuesday of each month).",
         source: "https://addisontownshipmi.gov/", sourceLabel: "Addison Township — official site"
+      },
+      {
+        date: "2026-11-16", type: "protection", isNew: true,
+        label: "Moratorium action logged by tracker (unverified)",
+        detail: "Moratorium action logged Nov 16, 2026 by Siting Radar (single tracker; may be the same as the Dec 15, 2025 entry below or an extension). Verify against township minutes.",
+        source: "https://sitingradar.com/data-center-moratoria", sourceLabel: "Siting Radar"
       }
     ]
   },
@@ -2066,6 +2097,12 @@ const COMMUNITIES = [
         label: "Next Planning Commission meeting: Oct 8, 2026, 6:00 PM",
         detail: "Per the Township's official published 2026 meeting-date list; the Sept 10 occurrence has already passed.",
         source: "https://www.indtwp.com/government/meeting_dates_and_times.php", sourceLabel: "Independence Township — 2026 meeting dates"
+      },
+      {
+        date: "2026-11-10", type: "surveillance", isNew: true,
+        label: "Board orders Flock cameras covered; Flock disputes contract end date",
+        detail: "Board ended its Flock deal unanimously in Sept 2026. On Nov 10 it voted to have Public Works cover the cameras; staff then found four cut down. Flock says the contract runs through June 2027 and payments are still owed; the township says it ended Oct 2026. Supervisor: 'we're not paying,' expects court. ~$24K/yr for 8 cameras (Clarkston News Nov 18; WDIV Nov 24).",
+        source: "https://www.clickondetroit.com/news/local/2026/11/25/independence-township-in-dispute-with-flock-safety-over-contract-start-date-after-voting-to-remove-cameras/", sourceLabel: "WDIV, Nov 24, 2026"
       }
     ]
   },
@@ -2635,6 +2672,12 @@ const COMMUNITIES = [
         alertNote: "Public hearing on the data-center ordinance AND the new Data Center Overlay District map (I-1/I-2 along Xcelsior Dr, Hummer Lake Rd, Metamora Rd, M-24).",
         source: "https://oxfordtwpmi.gov/planning-commission/",
         sourceLabel: "Oxford Township, Planning Commission page (special meeting agenda)"
+      },
+      {
+        date: "2026-11-16", type: "protection", isNew: true,
+        label: "PC recommends Board approve data-center ordinance + overlay map (pending attorney sign-off)",
+        detail: "PC voted Nov 16, 2026 (special meeting, Oxford HS PAC) to recommend the Board approve both the data-center text amendment and the Data Center Overlay map amendment, subject to final township-attorney approval. Vote count and Board date not reported. Changes since Sept 10: 60+ revisions, 66-acre max developable area, 300 ft buffer from residential/institutional/recreation land, 55/45 dBA day/night at property line; added conditions: cooling performance standards, development agreement before any permit, post-operation noise testing. 44 speakers, none in support. Moratorium ends Feb 11, 2027 (Oxford Leader, Nov 25).",
+        source: "https://oxfordleader.com/articles/news/oxford-twp-pc-recommends-board-approve-data-centers-ordinance-text-map-amendment/", sourceLabel: "Oxford Leader, Nov 25, 2026"
       }
     ]
   },
@@ -2959,6 +3002,12 @@ const COMMUNITIES = [
         detail: "Regularly meets the 2nd and 4th Tuesday of each month in the Township Boardroom.",
         source: "https://civiccentertv.com/category/meetings/west-bloomfield-planning-commission/", sourceLabel: "Civic Center TV — West Bloomfield Planning Commission broadcasts",
         packetChecked: true
+      },
+      {
+        date: "2026-11-16", type: "surveillance", isNew: true,
+        label: "Board asked to direct attorney to negotiate early exit from Flock contract (outcome not found)",
+        detail: "Nov 16 board agenda: direction to the township attorney to negotiate early termination of the Flock contract (~$59K/yr through 2028; early exit ~$11.5K). Township also weighing a larger Axon contract (~$440K/yr vs ~$283K now). Outcome of the Nov 16 meeting not found (WXYZ Nov 16; WRIF Nov 18).",
+        source: "https://wrif.com/2026/11/18/west-bloomfield-weighs-exit-from-flock-camera-contract-as-axon-alternative-emerges/", sourceLabel: "WRIF, Nov 18, 2026"
       }
     ]
   },
