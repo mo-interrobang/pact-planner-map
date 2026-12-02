@@ -482,7 +482,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a class="here" aria-current="page" href="oakland.html">Oakland County</a><a href="timeline.html">CWA Pattern Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>Oakland County — Data Center Watch <span class="cwa-badge" style="background:#34d399;">PROVEN vs UNPROVEN</span></h1>
   <p class="subtitle">A county-focused companion to the statewide map: what is documented (green), what is circulating unverified (red), when each fight moved, and where every municipality sits. Hover timeline events for detail — click a dot to pin the card and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-11-29 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-12-02 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
 </div>
 </div>
 
@@ -1365,9 +1365,22 @@ const COMMUNITIES = [
     statusLabel: "NON-CWA — DATA CENTER ACTIVITY",
     events: [
       {
+        date: "2025-12-15", type: "meeting",
+        label: "City Council approves Metrobloks site plan 5-2",
+        detail: "After roughly six hours of public comment, Council approved Metrobloks LLC's site plan for a 100 MW, ~109,700 sq ft, two-story data center on ~12.2 vacant acres on Inkster Rd between 11 Mile and I-696. The Planning Commission had recommended it Nov 19, 2025. The city says data centers are permitted by right in the Regional Center (RC) district, so no formal public hearing was required.",
+        source: "https://planetdetroit.org/2025/12/southfield-data-center-approval/", sourceLabel: "Planet Detroit, Dec 2025",
+        packet: "https://www.cityofsouthfield.com/news/city-southfield-statement-regarding-proposed-data-center"
+      },
+      {
+        date: "2026-07-20", type: "meeting",
+        label: "Joint Council/Planning Commission: moratorium raised, no action",
+        detail: "Councilwoman Houge asked for a moratorium so officials could educate themselves. Councilman Mandelbaum said one was not necessary and floated a compromise. Councilwoman Haynes backed data centers but asked for a city-wide review of possible locations and incentives. The city administrator said smaller 100,000-200,000 sq ft facilities were more likely than Saline-scale ones and compared public concern to 1990s cell-tower fears. Planner Croad said the Metrobloks plan went to Council only because it triggered a community impact statement. No motion or vote; Economic Development to prepare a data center fact sheet for officials (minutes pp. 2-3).",
+        source: "https://www.cityofsouthfield.com/sites/default/files/inline-files/pc-min-07202026.pdf", sourceLabel: "City of Southfield, July 20, 2026 joint meeting minutes"
+      },
+      {
         date: "2026-09-13", type: "community",
         label: "Logged in the Sept 13, 2026 completeness sweep",
-        detail: "NEW (2026-08-19, cross-referenced from MLive's statewide data center tracking map): developer Metrobloks proposed a 100-megawatt data center on a vacant parcel near I-696. Status: Pending — Southfield city leaders voted to approve plans on Dec. 15, 2025. Source: MLive, Dec 2025 — https://www.mlive.com/news/2025/12/100k-square-foot-data-center-proposed-for-vacant-southfield-parcel-near-i-696.html"
+        detail: "SUPERSEDED by the 2026-11-30 entry below: NEW (2026-08-19, cross-referenced from MLive's statewide data center tracking map): developer Metrobloks proposed a 100-megawatt data center on a vacant parcel near I-696. Status: Pending — Southfield city leaders voted to approve plans on Dec. 15, 2025. Source: MLive, Dec 2025 — https://www.mlive.com/news/2025/12/100k-square-foot-data-center-proposed-for-vacant-southfield-parcel-near-i-696.html"
       },
       {
         date: "2026-09-14", type: "meeting", isNew: true,
@@ -1391,6 +1404,13 @@ const COMMUNITIES = [
         detail: "FOX 2 (Oct 7, 2026, citing the Detroit News analysis of Flock audit logs) names Southfield PD among Michigan agencies whose Flock searches were linked to ICE, in a human-trafficking case. This is about Flock/ALPR use, not data centers.",
         source: "https://www.fox2detroit.com/news/metro-detroit-police-accused-using-flock-cameras-help-ice-make-arrests",
         sourceLabel: "FOX 2, Oct 7, 2026"
+      },
+      {
+        date: "2026-11-30", type: "developer", isNew: true,
+        label: "Mayor: Metrobloks project 'in limbo,' no financing or customer",
+        detail: "Mayor Ken Siver told the Detroit News the approved 100 MW Metrobloks project has no financing and no customer and is 'somewhat in doubt.' The company says it is close to a deal; the mayor says nothing has materialized. Metrobloks has 18 months from the Dec 15, 2025 vote to submit full building plans (about mid-June 2027, computed). A resident-run opposition group (~644 members as of Nov 25) has been leafleting the adjoining Farmington Hills neighborhood and wants the site rezoned as a nature preserve. No moratorium or data center ordinance has been adopted.",
+        alertNote: "Approved Southfield data center stalled: no financing or customer per the mayor (Nov 30). Building-plan deadline about mid-June 2027.",
+        source: "https://wrif.com/2026/12/02/southfield-data-center-approved-in-2025-lacks-financing-and-customer-mayor-says/", sourceLabel: "Detroit News via DetroitNewsroom, Dec 2, 2026"
       }
     ]
   },
@@ -3922,7 +3942,7 @@ const OAKLAND = [
         cwa_flag: false,
         cwa_alumni: false,
         data_center_case: true,
-        data_center_notes: "NEW (2026-08-19, cross-referenced from MLive's statewide data center tracking map): developer Metrobloks proposed a 100-megawatt data center on a vacant parcel near I-696. Status: Pending — Southfield city leaders voted to approve plans on Dec. 15, 2025. Source: MLive, Dec 2025 — https://www.mlive.com/news/2025/12/100k-square-foot-data-center-proposed-for-vacant-southfield-parcel-near-i-696.html",
+        data_center_notes: "UPDATED 2026-12-02: STALLED. Metrobloks LLC's 100 MW data center (two stories, ~109,700 sq ft, ~12.2 ac, east side of Inkster Rd between 11 Mile and I-696, on the Farmington Hills line) has no financing and no customer, per Mayor Ken Siver in the Detroit News (Nov 30, 2026). He called it 'in limbo' and 'somewhat in doubt.' The company says it is close to a deal; the mayor says nothing has materialized. Metrobloks has 18 months from the Dec 15, 2025 council vote to submit full building plans (about mid-June 2027, computed, not a published date). History: Planning Commission favorable recommendation Nov 19, 2025; City Council approved the site plan 5-2 on Dec 15, 2025 after ~6 hours of comment. Data centers are a by-right use in the Regional Center (RC) district, so no formal public hearing was required; the plan went to Council only because it triggered a community impact statement. July 20, 2026 joint Council/Planning Commission meeting: Councilwoman Houge asked for a moratorium, Councilman Mandelbaum opposed one, the city administrator compared public concern to 1990s cell-tower fears; no motion, staff told to prepare a data center fact sheet. No moratorium or data center ordinance adopted as of Dec 2, 2026. A resident-run opposition group (~644 members as of Nov 25) wants the site rezoned as a nature preserve. Sources: https://wrif.com/2026/12/02/southfield-data-center-approved-in-2025-lacks-financing-and-customer-mayor-says/ ; https://www.cityofsouthfield.com/sites/default/files/inline-files/pc-min-07202026.pdf ; https://www.cityofsouthfield.com/news/city-southfield-statement-regarding-proposed-data-center ; https://planetdetroit.org/2025/12/southfield-data-center-approval/ | EARLIER NOTE, SUPERSEDED by the 2026-12-02 update: NEW (2026-08-19, cross-referenced from MLive's statewide data center tracking map): developer Metrobloks proposed a 100-megawatt data center on a vacant parcel near I-696. Status: Pending — Southfield city leaders voted to approve plans on Dec. 15, 2025. Source: MLive, Dec 2025 — https://www.mlive.com/news/2025/12/100k-square-foot-data-center-proposed-for-vacant-southfield-parcel-near-i-696.html",
         notes: "Terry Croad has served as Southfield's Director of Planning since 2010. AICP and ASLA credentials. In-house position.",
         work_history: null,
         sources: ["City of Southfield"]
