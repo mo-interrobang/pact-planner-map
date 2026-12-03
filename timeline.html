@@ -483,7 +483,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a href="oakland.html">Oakland County</a><a class="here" aria-current="page" href="timeline.html">CWA Pattern Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>CWA Pattern — Michigan Communities vs. Data Center Developers <span class="cwa-badge">CARLISLE/WORTMAN ASSOCIATES</span></h1>
   <p class="subtitle">When each community was approached, who CWA placed as planner, and how each case unfolded. Hover events for full detail — click a dot to pin the card open and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-11-30 (Oracle co-CEO comments on Saline rollout; Romulus Nov 9 moratorium added; Lenox Dec 4 hearing time). Earlier, Nov 29: (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-12-03 (Allen Park moratorium end date confirmed June 9, 2027; Dec 3 PC added; Superior Ord. 206 adoption and Pittsfield copy-paste slips; Wixom Table 2 correction). Earlier, Nov 30: (Oracle co-CEO comments on Saline rollout; Romulus Nov 9 moratorium added; Lenox Dec 4 hearing time). Earlier, Nov 29: (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
 </div>
 
 <div class="view-switch" role="tablist" aria-label="Timeline view">
@@ -507,7 +507,7 @@ body {
     <div class="pattern-card">
       <div class="pattern-card-num">Pattern 3 — Shared Numeric Template</div>
       <div class="pattern-card-title">Corrected Aug 1, 2026: same numbers, not a noise loophole</div>
-      <div class="pattern-card-body">An earlier version of this card claimed Berlin Township's draft left cooling equipment unregulated at a 65 dBA generator-only cap. A direct read of the actual ordinance text disproves that: it caps <strong>"backup generators and cooling equipment"</strong> together at 65 dBA, with no loophole. What IS confirmed, per the full-text comparison last updated Aug 4, 2026: <strong>9 template matches across ~40 Michigan municipalities checked</strong> — near-identical "Purpose and Intent" language and matching numeric standards (60% max lot coverage, 8am–6pm generator testing hours, renewable-energy and PUE targets) reused and tuned per site, not independently reinvented each time. Wixom is the control case: same firm, same months, zero template fingerprints — proving the template is a choice, not a house style. NEW 2026-09-05: Putnam Township (Livingston Co.) is a second control case, found while inventorying master plans — CWA's Joe Pezzotti holds the township's master-planning contract, but the May 13, 2026 data-center/cryptocurrency-mining ordinance draft there was presented by the township's own in-house Zoning Administrator, Ashley Cepeda, with no CWA authorship anywhere in it. See the vault's CWA-Ordinance-Pattern-Comparison note for the full analysis.</div>
+      <div class="pattern-card-body">An earlier version of this card claimed Berlin Township's draft left cooling equipment unregulated at a 65 dBA generator-only cap. A direct read of the actual ordinance text disproves that: it caps <strong>"backup generators and cooling equipment"</strong> together at 65 dBA, with no loophole. What IS confirmed, per the full-text comparison last updated Aug 4, 2026: <strong>9 template matches across ~40 Michigan municipalities checked</strong> — near-identical "Purpose and Intent" language and matching numeric standards (60% max lot coverage, 8am–6pm generator testing hours, renewable-energy and PUE targets) reused and tuned per site, not independently reinvented each time. Wixom is the control case: same firm, same months, zero template fingerprints — proving the template is a choice, not a house style. NEW 2026-09-05: Putnam Township (Livingston Co.) is a second control case, found while inventorying master plans — CWA's Joe Pezzotti holds the township's master-planning contract, but the May 13, 2026 data-center/cryptocurrency-mining ordinance draft there was presented by the township's own in-house Zoning Administrator, Ashley Cepeda, with no CWA authorship anywhere in it. See the vault's CWA-Ordinance-Pattern-Comparison note for the full analysis. <strong>NEW 2026-12-03, copy-paste evidence in adopted law:</strong> Superior's adopted Ord. 206 requires neighborhood meetings 'within Pittsfield Township' and cites two Pittsfield section numbers (11.51.H.1 and L(6)(d)) that do not exist in Superior's code. The same typo, 'High Resources Demand Facilities,' sits in the same sentence in Allen Park's drafts and the adopted Pittsfield, Superior and Green Oak ordinances. All three adopted ordinances still contain unfilled template brackets, '[EPCRA Tier II and/or applicable state hazardous materials reporting]' and '[state/federal hazardous waste generator requirements],' which also appear in Allen Park's and Springfield's drafts. This shows shared source text, not intent.</div>
     </div>
     <div class="pattern-card">
       <div class="pattern-card-num">Pattern 4 — Developer Law Firm</div>
@@ -922,11 +922,19 @@ const COMMUNITIES = [
   "statusLabel": "ACTIVE",
   "events": [
    {
+    "date": "2026-12-03",
+    "type": "future",
+    "isNew": true,
+    "label": "Planning Commission: noise rules (K&S Engineering) and data center size categories",
+    "detail": "Dec 3, 2026 PC agenda has one item: the HRDF/data center ordinance, focused on (a) noise regulations recommended by K&S Engineering, the city's acoustics consultant (Darren Brown presenting), and (b) data center definitions and size categories. The noise draft (packet pp. 4-7) keeps 55/45 dBA and 70/60 dBC near homes; raises the limit to the measured background level (one-hour L90) where road, rail or aircraft noise already exceeds it; limits generator testing to 8am-6pm weekdays with no annual cap; and leaves the RD district out of the noise table. The definitions item matters most: the Nov 2 draft exempts a 'small-scale data center' category whose size and power limits are still blank. Moratorium now runs through June 9, 2027 (Nov 27 memo).",
+    "sourceLabel": "City of Allen Park, PC agenda and packet, Dec 3, 2026 (resident copy)"
+   },
+   {
     "date": "2026-11-10",
     "type": "protection",
     "isNew": true,
     "label": "Council extends the data-center moratorium six more months (unanimous)",
-    "detail": "City Council voted unanimously Nov 10, 2026 to extend the June 9 moratorium by six months, after the PC recommended it Nov 5, to finish ordinance language on noise, water and electricity. New expiration date not stated in coverage; about June 2027 by inference.",
+    "detail": "City Council voted unanimously Nov 10, 2026 to extend the June 9 moratorium by six months, after the PC recommended it Nov 5, to finish ordinance language on noise, water and electricity. New expiration date: June 9, 2027, per Auerbach's Nov 27, 2026 memo to the Planning Commission (coverage had not stated it).",
     "source": "https://downriversundaytimes.com/2026/11/13/allen-park-city-council-adds-six-months-to-data-center-moratorium/",
     "sourceLabel": "Downriver Sunday Times, Nov 13, 2026; Detroit News, Nov 12"
    },
@@ -935,7 +943,7 @@ const COMMUNITIES = [
     "type": "future",
     "isNew": true,
     "label": "Planning Commission: HRDF/data center ordinance back on the agenda (review and discuss)",
-    "detail": "The Nov 5, 2026 PC agenda (7:00 PM) lists under Old Business: High Resource Demand Facility/Data Center Zoning Ordinance Amendment, 'review and discuss updates to a draft zoning ordinance text amendment.' Not a public hearing or vote. First PC posting on the ordinance found since July. Only the July 15 minutes are up for approval; Sept 3 minutes are not listed. Moratorium expires Dec 8, 2026.",
+    "detail": "The Nov 5, 2026 PC agenda (7:00 PM) lists under Old Business: High Resource Demand Facility/Data Center Zoning Ordinance Amendment, 'review and discuss updates to a draft zoning ordinance text amendment.' Not a public hearing or vote. First PC posting on the ordinance found since July. Only the July 15 minutes are up for approval; Sept 3 minutes are not listed. Moratorium expires Dec 8, 2026. | UPDATE 2026-12-03, from the draft Nov 5 minutes in the Dec 3 packet: 5 of 9 voting members present; the meeting ran 7:02 to 7:17 pm; the motion recommending a six-month moratorium extension was taken under Communications, not as an agenda item; on the ordinance, commissioners 'support narrowing the scope of the draft ordinance.'",
     "sourceLabel": "City of Allen Park, PC agenda, Nov 5, 2026 (resident copy)"
    },
    {
@@ -1344,7 +1352,7 @@ const COMMUNITIES = [
     "date": "2026-08-25",
     "type": "legal",
     "label": "CORRECTED: Second reading & adoption — setback walked back to 1,500 ft, not held at 2,640",
-    "detail": "Council adopts the final ordinance Aug 25-26 — but retreats from the 2,640 ft (half-mile) setback its own Aug 3 legal review had reached, down to 1,500 ft, plus a well-water ban and mandatory sound study. Three of seven members wanted to hold at the half mile and were outvoted. Councilman Peter Behrmann, who pushed the smaller number (citing Milford's ordinance as precedent): 'I'd rather have a number we can stand behind and not risk losing.' Mayor Beagle said defensibility against the pending federal suit was explicitly a factor. Council also ends the moratorium early, effective no later than Sept 6, 2026, rather than letting it run to its original Sept 24 expiration. (An earlier version of this timeline entry, sourced to an unconfirmed 'Aug 17 second-reading draft,' incorrectly reported the adopted setback as 1,000 ft — corrected here against three independent sources.)",
+    "detail": "UPDATE 2026-12-03: the adopted text the City filed in federal court (Exhibit 4, ECF No. 7-5) keeps Table 2, the ambient-based limit: where measured ambient is below the Table 1 limits, the limit becomes ambient +1 dBA/dBC. Staff and counsel had recommended deleting it Aug 17; it was not deleted. | Council adopts the final ordinance Aug 25-26 — but retreats from the 2,640 ft (half-mile) setback its own Aug 3 legal review had reached, down to 1,500 ft, plus a well-water ban and mandatory sound study. Three of seven members wanted to hold at the half mile and were outvoted. Councilman Peter Behrmann, who pushed the smaller number (citing Milford's ordinance as precedent): 'I'd rather have a number we can stand behind and not risk losing.' Mayor Beagle said defensibility against the pending federal suit was explicitly a factor. Council also ends the moratorium early, effective no later than Sept 6, 2026, rather than letting it run to its original Sept 24 expiration. (An earlier version of this timeline entry, sourced to an unconfirmed 'Aug 17 second-reading draft,' incorrectly reported the adopted setback as 1,000 ft — corrected here against three independent sources.)",
     "source": "https://www.detroitnews.com/story/news/local/oakland-county/2026/08/30/wixom-moves-forward-with-data-center-restrictions-as-lawsuit-looms/91475277007/",
     "sourceLabel": "Detroit News, Aug 30, 2026"
    },
@@ -1376,7 +1384,7 @@ const COMMUNITIES = [
     "date": "2026-09-21",
     "type": "cwa-action",
     "label": "PC agenda: noise ordinance amendment discussion",
-    "detail": "CONFIRMED 2026-09-20 (a resident's own downloaded agenda): Sept 21, 2026 PC agenda item 2 under New Business is a discussion-only item, \"Noise Ordinance Amendment\" — no text of the proposed amendment attached to the agenda itself. Given the data-center ordinance's mandatory sound study and well-documented noise-standard fights (the deleted Table 2 ambient standard, the city's own $28,500 ambient noise study), this is very likely a follow-on to that fight, not a routine update; worth pulling the actual discussion memo/minutes once posted. Only other New Business item on the agenda is an unrelated food-truck temporary land use permit at 28055 S. Wixom Rd.",
+    "detail": "CONFIRMED 2026-09-20 (a resident's own downloaded agenda): Sept 21, 2026 PC agenda item 2 under New Business is a discussion-only item, \"Noise Ordinance Amendment\" — no text of the proposed amendment attached to the agenda itself. Given the data-center ordinance's mandatory sound study and well-documented noise-standard fights (the Table 2 ambient standard, which staff and counsel proposed deleting Aug 17 but which survives in the adopted text [corrected 2026-12-03], the city's own $28,500 ambient noise study), this is very likely a follow-on to that fight, not a routine update; worth pulling the actual discussion memo/minutes once posted. Only other New Business item on the agenda is an unrelated food-truck temporary land use permit at 28055 S. Wixom Rd.",
     "source": "https://www.wixomgov.org/Home/Components/Calendar/Event/4941/18",
     "sourceLabel": "City of Wixom — Sept 21, 2026 PC agenda (a resident's own download)"
    }
@@ -1529,6 +1537,14 @@ const COMMUNITIES = [
   "statusLabel": "ACTIVE — CWA PRESIDENT",
   "events": [
    {
+    "date": "2026-10-19",
+    "type": "protection",
+    "isNew": true,
+    "label": "Board adopts Ord. 206 (zoning rewrite) with HRDF/data center rules; Pittsfield's text copied in",
+    "detail": "Ord. 206 adopted Oct 19, 2026, effective Oct 22, adopting the zoning ordinance text dated Sept 21, 2026. Sec. 10.05.JJ: 500 ft from residential, schools and parks; 10-acre minimum lot; 50/40 dBA day/night including cooling, plus 45/35 dBC at 125 Hz and below; generator testing 8am-6pm weekdays, max 100 hours a year, with public notice; complaint-triggered testing at the owner's expense; 90% renewable; PUE 1.2; 150% decommissioning security. The noise and generator text is Pittsfield's word for word except the dBC numbers, and three Pittsfield references were left in: neighborhood meetings must be held 'within Pittsfield Township' (printed p. 10-99), and generator testing cites 'Section 11.51.H.1' and 'Section L(6)(d)' (pp. 10-107, 10-108), Pittsfield section numbers that do not exist in Superior's code.",
+    "sourceLabel": "Superior Charter Township, Ord. 206 (adopted Oct 19, 2026) and Sept 21, 2026 first-reading text"
+   },
+   {
     "date": "2026-02-25",
     "type": "cwa-action",
     "label": "CWA drafts first-ever data center definitions for zoning code",
@@ -1545,7 +1561,7 @@ const COMMUNITIES = [
    {
     "date": "2026-08-26",
     "type": "community",
-    "label": "Past date, outcome not yet logged: Next scheduled Planning Commission meeting",
+    "label": "SUPERSEDED (see Oct 19 adoption): Planning Commission meeting",
     "detail": "Superior Township's Planning Commission page shows its next regular meeting (fourth-Wednesday cadence) is August 26, 2026, with no agenda/packet posted yet as of July 31, 2026. No public hearing, PC vote, or Board adoption of the July 7 draft has been reported as of this date — the ordinance rewrite appears to still be in the post-draft, pre-Board-hearing stage. No data center, BESS, or edge-DC development proposal has surfaced for Superior Township itself, despite its border with Ypsilanti Township's UM/LANL fight — no source connects the two.",
     "source": "https://superiortownship.org/boards-commissions/planning-commision/",
     "sourceLabel": "Superior Township — Planning Commission page"
@@ -2069,7 +2085,7 @@ function xPath(cx, cy, r) {
 // ─────────────────────────────────────────────
 const activeTypes = new Set(Object.keys(TYPES));
 const LANE_H = 148;
-const TODAY = '2026-11-30';
+const TODAY = '2026-12-03';
 
 // ─────────────────────────────────────────────
 //  LEGEND
