@@ -480,10 +480,10 @@ body {
 <body>
 
 <div class="page-header">
-  <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a href="oakland.html">Oakland County</a><a class="here" aria-current="page" href="timeline.html">CWA Pattern Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
+  <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a href="oakland.html">Oakland County</a><a class="here" aria-current="page" href="timeline.html">CWA Pattern Timeline</a><a href="cwa-full-timeline.html">Full CWA Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>CWA Pattern — Michigan Communities vs. Data Center Developers <span class="cwa-badge">CARLISLE/WORTMAN ASSOCIATES</span></h1>
   <p class="subtitle">When each community was approached, who CWA placed as planner, and how each case unfolded. Hover events for full detail — click a dot to pin the card open and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-12-03 (Allen Park moratorium end date confirmed June 9, 2027; Dec 3 PC added; Superior Ord. 206 adoption and Pittsfield copy-paste slips; Wixom Table 2 correction). Earlier, Nov 30: (Oracle co-CEO comments on Saline rollout; Romulus Nov 9 moratorium added; Lenox Dec 4 hearing time). Earlier, Nov 29: (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-12-05 (FOIA cross-check: Allen Park pre-application meeting, roadmap and approval-first motions; Berlin planner emails; see the Full CWA Timeline page); earlier: Allen Park moratorium end date confirmed June 9, 2027; Dec 3 PC added; Superior Ord. 206 adoption and Pittsfield copy-paste slips; Wixom Table 2 correction). Earlier, Nov 30: (Oracle co-CEO comments on Saline rollout; Romulus Nov 9 moratorium added; Lenox Dec 4 hearing time). Earlier, Nov 29: (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
 </div>
 
 <div class="view-switch" role="tablist" aria-label="Timeline view">
@@ -825,6 +825,11 @@ const COMMUNITIES = [
   "cwaStatus": "active",
   "statusLabel": "ACTIVE",
   "events": [
+   {"date": "2026-01-05", "type": "legal", "isNew": true, "label": "Kreps proposes a 3-member subcommittee to work directly with CWA", "detail": "Berlin FOIA: drafting moves from the full Planning Commission to a small subcommittee.", "sourceLabel": "Berlin Twp FOIA, planner memo (Jan 5, 2026)"},
+   {"date": "2026-02-25", "type": "legal", "isNew": true, "label": "Draft renamed 'High Resource Demand Facilities'", "detail": "Same HRDF label CWA used in Allen Park.", "sourceLabel": "Berlin Twp FOIA, planner memo (Feb 25, 2026)"},
+   {"date": "2026-04-08", "type": "legal", "isNew": true, "label": "Planner: 'Another public hearing is not required'", "detail": "After revisions following the Mar 16 hearing, the planner advises no second hearing.", "sourceLabel": "Berlin Twp FOIA, planner emails (Mar 30 and Apr 8, 2026)"},
+   {"date": "2026-05-05", "type": "legal", "isNew": true, "label": "Planner declines to post the latest draft before the PC meeting", "detail": "The newest draft is held back from the public packet.", "sourceLabel": "Berlin Twp FOIA, planner email (May 5, 2026)"},
+   {"date": "2026-07-16", "type": "legal", "isNew": true, "label": "CWA draft on hold for the Michigan Townships Association template", "detail": "Township attorney directs waiting for the MTA model ordinance.", "sourceLabel": "Berlin Twp FOIA, email (Jul 16, 2026)"},
    {
     "date": "2025-08-25",
     "type": "cwa-action",
@@ -921,6 +926,10 @@ const COMMUNITIES = [
   "cwaStatus": "active",
   "statusLabel": "ACTIVE",
   "events": [
+   {"date": "2025-09-25", "type": "developer", "isNew": true, "label": "Pre-application meeting: 'only a site plan approval needed'", "detail": "City FOIA records: the Solstice consultant's meeting recap with CWA, the city administrator, the building official and the engineer describes the site as zoned for the use with only a site plan approval needed. First contact email came two days earlier.", "sourceLabel": "Allen Park FOIA 31-2026, meeting recap email (Sept 25, 2025)"},
+   {"date": "2025-09-26", "type": "developer", "isNew": true, "label": "Auerbach sends Solstice a roadmap to approval", "detail": "Planner's email lays out the review steps, a 60 dB noise target and the possibility of same-night final approval. Sent about five weeks before any formal submission.", "sourceLabel": "Allen Park FOIA 31-2026, planner email (Sept 26, 2025)"},
+   {"date": "2025-12-19", "type": "developer", "isNew": true, "label": "Soundscape Engineering writes Solstice's noise study (for the developer)", "detail": "Updated May 13, 2026, the day of the hearing. The same firm is the township's peer reviewer in Van Buren and Wixom's city sound engineer.", "sourceLabel": "Soundscape report, Solstice NIA (Dec 19, 2025; updated May 13, 2026)"},
+   {"date": "2026-03-05", "type": "developer", "isNew": true, "label": "CWA's suggested motions list approval first", "detail": "CWA's lead motion option is approval with conditions even though its own review lists numerous required revisions.", "sourceLabel": "Allen Park FOIA 31-2026, PC suggested motions (Mar 5, 2026)"},
    {
     "date": "2026-12-03",
     "type": "future",
@@ -2085,7 +2094,7 @@ function xPath(cx, cy, r) {
 // ─────────────────────────────────────────────
 const activeTypes = new Set(Object.keys(TYPES));
 const LANE_H = 148;
-const TODAY = '2026-12-03';
+const TODAY = '2026-12-05';
 
 // ─────────────────────────────────────────────
 //  LEGEND

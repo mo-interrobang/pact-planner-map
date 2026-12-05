@@ -479,7 +479,7 @@ body {
 <body>
 
 <div class="page-header">
-  <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a class="here" aria-current="page" href="oakland.html">Oakland County</a><a href="timeline.html">CWA Pattern Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
+  <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a class="here" aria-current="page" href="oakland.html">Oakland County</a><a href="timeline.html">CWA Pattern Timeline</a><a href="cwa-full-timeline.html">Full CWA Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>Oakland County — Data Center Watch <span class="cwa-badge" style="background:#34d399;">PROVEN vs UNPROVEN</span></h1>
   <p class="subtitle">A county-focused companion to the statewide map: what is documented (green), what is circulating unverified (red), when each fight moved, and where every municipality sits. Hover timeline events for detail — click a dot to pin the card and follow its source link.</p>
   <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-12-03 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
@@ -788,8 +788,20 @@ const COMMUNITIES = [
     statusLabel: "NON-CWA / UNKNOWN",
     events: [
       {
-        date: "2025-09-15", type: "developer",
-        label: "PC approves Project Flex site plan",
+        date: "2025-02-01", type: "developer",
+        label: "Verrus and Walbridge begin working together; township FOIA finds no records",
+        detail: "At the Sept 8, 2025 hearing Verrus said it had been working with Walbridge since February 2025. A FOIA for the township's internal communications from Jan to Apr 2025 (FO-26-038) returned no records. Month approximate.",
+        source: "", sourceLabel: "Lyon PC minutes Sept 8, 2025; Lyon FOIA tracker (resident copies)"
+      },
+      {
+        date: "2026-02-15", type: "protection",
+        label: "K&S Engineers hired as the township's independent sound reviewer",
+        detail: "The same firm is now Allen Park's noise consultant and appears in the Wixom federal suit exhibits. Month approximate.",
+        source: "", sourceLabel: "Lyon Township records (resident copies)"
+      },
+      {
+        date: "2025-09-08", type: "developer",
+        label: "PC approves Project Flex site plan (date corrected to Sept 8 from minutes)",
         detail: "Planning Commission approves the site plan (month approximate — September 2025 per the township FAQ) for Project Flex: a ~180-acre, ~1.8M sq ft data center by Verrus — a Sidewalk Infrastructure Partners company backed by Alphabet, StepStone, and Ontario Teachers — on Walbridge-owned land on the east side of Milford Rd south of New Hudson Drive W. DTE is planning a dedicated substation for the site. Approval comes BEFORE any moratorium exists.",
         source: "https://cms2.revize.com/revize/lyontownship/Temporary/2025-12-18%20Data%20Center%20FAQs.pdf", sourceLabel: "Lyon Township — official Project Flex FAQ, Dec 18, 2025"
       },
