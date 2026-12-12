@@ -482,7 +482,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a class="here" aria-current="page" href="oakland.html">Oakland County</a><a href="timeline.html">CWA Pattern Timeline</a><a href="cwa-full-timeline.html">Full CWA Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>Oakland County — Data Center Watch <span class="cwa-badge" style="background:#34d399;">PROVEN vs UNPROVEN</span></h1>
   <p class="subtitle">A county-focused companion to the statewide map: what is documented (green), what is circulating unverified (red), when each fight moved, and where every municipality sits. Hover timeline events for detail — click a dot to pin the card and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-12-03 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-12-11 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
 </div>
 </div>
 
@@ -896,6 +896,12 @@ const COMMUNITIES = [
         source: "https://www.lyontwp.org/government/township_boards_and_commissions/planning_commission_.php",
         alertNote: "Meeting date passed. Whether Verrus's 6th Project Flex site plan was heard is unconfirmed: no agenda, minutes, or coverage found as of Oct 29. Check lyontwp.org by hand.",
         sourceLabel: "Lyon Township, Planning Commission page"
+      },
+      {
+        date: "2026-12-11", type: "developer", isNew: true,
+        label: "Crain's: Project Flex's progress said to hinge on Anthropic's IPO",
+        detail: "Daily sweep, 2026-12-11: Crain's Detroit (Nov 2, 2026) published 'Lyon Township data center hinges on Anthropic IPO' -- paywalled, not yet fully read, but the first dated source explicitly tying Project Flex's progress/financing to Anthropic completing an IPO. Crain's has separately reported Anthropic as the project's intended end-user since an April 14, 2026 story; compute-atlas.com's facility record (last updated Oct 22, 2026) also lists Anthropic as the reported end user, citing Crain's. The 6th site-plan revision's outcome (Oct 26, 2026 PC date or later) remains unconfirmed.",
+        source: "https://www.crainsdetroit.com/technology/cdb-anthropic-ipo-data-center-lyon-township-20261102", sourceLabel: "Crain's Detroit, Nov 2, 2026 (headline)"
       }
     ]
   },
@@ -981,6 +987,12 @@ const COMMUNITIES = [
         label: "Next Township Board meeting: Oct 8, 2026, 7:00 PM",
         detail: "Per the Township's official 2026 meeting-dates schedule (2nd Thursday of each month); the Sept 10 occurrence has already passed.",
         source: "https://cms1files.revize.com/springfieldtwp/2026_Meeting_Dates.pdf", sourceLabel: "Springfield Township — 2026 meeting schedule"
+      },
+      {
+        date: "2026-12-11", type: "meeting", isNew: true,
+        label: "Nov 17 PC packet reveals the actual draft ordinance text: tiered definitions + new 'High Resource Demand Facility' category",
+        detail: "Daily sweep, 2026-12-11: the Nov 17, 2026 PC packet revealed the draft ordinance text for the first time (cover-dated Nov 10, 2026): three tiers -- Accessory, Minor, and Major Data Center -- plus a separate 'High Resource Demand Facility' category (new code secs. 40-599/40-600/40-664) requiring a 10-acre minimum lot and a neighborhood meeting 21-60 days before the first public hearing, with notice to residents within 1,500 ft. The data-center item was Old Business only (not a hearing) on Nov 17; next PC meeting Dec 15, 2026. Note: the moratorium-expiration date above (Dec 10, 2026) has now passed with no confirmed extension/repeal/permanent-ordinance news found -- worth a direct check.",
+        source: "https://www.springfield-twp.us/departments/clerk/public_notices.php", sourceLabel: "Springfield Township public notices"
       }
     ]
   },
@@ -2710,6 +2722,13 @@ const COMMUNITIES = [
         label: "PC recommends Board approve data-center ordinance + overlay map (pending attorney sign-off)",
         detail: "PC voted Nov 16, 2026 (special meeting, Oxford HS PAC) to recommend the Board approve both the data-center text amendment and the Data Center Overlay map amendment, subject to final township-attorney approval. Vote count and Board date not reported. Changes since Sept 10: 60+ revisions, 66-acre max developable area, 300 ft buffer from residential/institutional/recreation land, 55/45 dBA day/night at property line; added conditions: cooling performance standards, development agreement before any permit, post-operation noise testing. 44 speakers, none in support. Moratorium ends Feb 11, 2027 (Oxford Leader, Nov 25). | UPDATE 2026-12-03 (draft text dated Oct 27, 2026, in the Nov 16 hearing packet): the draft now requires BOTH the dBA and dBC limits to be met (fixing the Sept 'or' wording): 55/45 dBA and 65/55 dBC at the lot line of any adjoining residential use, including across a road; night runs 7pm-7am; no 1/3-octave band at 200 Hz or below may exceed 60 dBZ; 6 dB tonal penalty. Backup generator noise must meet the limits in all scenarios, including testing and power outages (the Sept exemption is gone); testing weekdays 8am-5pm only, max 30 min weekly and 60 min monthly, and not on Air Quality Action Days; Tier 4 generators. Pre- and post-construction studies by an NCAC/INCE firm with peer review, and the Township's sound consultant must witness a physical test of all equipment before a certificate of occupancy. CWA's Oct 27 memo lists the ordinances it drew on: Brandon, Howell, Dexter, Washington and Pittsfield townships and the Michigan Township Association model.",
         source: "https://oxfordleader.com/articles/news/oxford-twp-pc-recommends-board-approve-data-centers-ordinance-text-map-amendment/", sourceLabel: "Oxford Leader, Nov 25, 2026"
+      },
+      {
+        date: "2026-12-11", type: "meeting", isNew: true,
+        label: "Dec 9 Township Board agenda did NOT include the data-center ordinance/overlay vote",
+        detail: "Daily sweep, 2026-12-11: fetched the Board's Dec 9, 2026 meeting agenda directly -- no data-center item, no 'Data Center Overlay District,' no Sec. 5.41 zoning text amendment anywhere on it. Only planning-adjacent items were a PC appointment and a ZBA resignation (both consent agenda) plus the 2nd reading of an unrelated Cemetery Ordinance. So the PC's Nov 16 recommendation (pending attorney review) did not reach the Board on Dec 9. No January 2027 Board meeting is posted yet -- still not formally adopted.",
+        alertNote: "Still not adopted: PC recommended approval Nov 16, but it wasn't on the Dec 9 Board agenda and no next Board date is posted yet.",
+        source: "https://oxfordtwpmi.gov/wp-content/uploads/2026/12/1-12-9-2026-Township-Board-Meeting-Agenda.pdf", sourceLabel: "Oxford Township, Dec 9, 2026 Board agenda"
       }
     ]
   },
