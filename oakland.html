@@ -482,7 +482,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a class="here" aria-current="page" href="oakland.html">Oakland County</a><a href="timeline.html">CWA Pattern Timeline</a><a href="cwa-full-timeline.html">Full CWA Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>Oakland County — Data Center Watch <span class="cwa-badge" style="background:#34d399;">PROVEN vs UNPROVEN</span></h1>
   <p class="subtitle">A county-focused companion to the statewide map: what is documented (green), what is circulating unverified (red), when each fight moved, and where every municipality sits. Hover timeline events for detail — click a dot to pin the card and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-12-11 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Compiled 2026-08-24, updated 2026-12-29 from official minutes, agendas, court filings, and press — every green card links to its source. Red cards state what evidence would settle them.</div>
 </div>
 </div>
 
@@ -788,6 +788,12 @@ const COMMUNITIES = [
     statusLabel: "NON-CWA / UNKNOWN",
     events: [
       {
+        date: "2026-12-17", type: "community", isNew: true,
+        label: "Project Flex protest at PC; board recall effort reported failed",
+        detail: "Residents protested Project Flex at a December Planning Commission meeting though it was not on the agenda, and an effort to recall board members was reported as failed on Dec 17, 2026 (Michigan Gander). The sixth site plan is dated Oct 13, 2026; no vote on it has been found.",
+        source: "https://gandernewsroom.com/news/politics/how-many-ai-data-centers-are-planned-in-michigan-we-counted/", sourceLabel: "Michigan Gander, Dec 2026"
+      },
+      {
         date: "2025-02-01", type: "developer",
         label: "Verrus and Walbridge begin working together; township FOIA finds no records",
         detail: "At the Sept 8, 2025 hearing Verrus said it had been working with Walbridge since February 2025. A FOIA for the township's internal communications from Jan to Apr 2025 (FO-26-038) returned no records. Month approximate.",
@@ -914,6 +920,19 @@ const COMMUNITIES = [
     statusLabel: "CWA — HIRED MID-FIGHT",
     events: [
       {
+        date: "2026-12-15", type: "meeting", isNew: true,
+        label: "PC public hearing on CWA-drafted data center / HRDF amendments",
+        detail: "The first public hearing on the CWA-drafted data center and High Resource Demand Facility amendments was on the Planning Commission's Dec 15, 2026 agenda; outcome not posted. Resolution 2026-19, extending the moratorium through Mar 11, 2027, was on the Dec 10 Board consent agenda; adoption not yet confirmed by minutes.",
+        alertNote: "First public hearing was on the Dec 15 agenda; outcome not posted.",
+        source: "https://okoenv.com/documents/2026/12/springfield-township-planning-commission-meeting-agenda-with-data-center-ordinance-amendments-december-15-2026.pdf/", sourceLabel: "Springfield Twp PC agenda, Dec 15, 2026 (copy)"
+      },
+      {
+        date: "2027-03-11", type: "future", isNew: true,
+        label: "Moratorium end date under Res. 2026-19",
+        detail: "Resolution 2026-19 on the Dec 10, 2026 Board consent agenda extends the moratorium through March 11, 2027. Adoption not yet confirmed by minutes.",
+        source: "https://www.springfield-twp.us/departments/clerk/public_notices.php", sourceLabel: "Springfield Township"
+      },
+      {
         date: "2026-11-17", type: "meeting", isNew: true,
         label: "Regular PC meeting Nov 17, 2026, 7:00 PM: CWA data-center redraft due",
         detail: "Month sweep, 2026-11-02: per the Oct 20 subcommittee memo in the Oct 27 PC packet, CWA's revised data-center amendments (after Fire Dept., Engineer and Attorney review) go to the full PC Nov 17, with cross-referenced text and a changes-from-August list. No public hearing date set; draft to be posted for public review first. The Oct 27 joint Board/PC special session was a roles-and-procedures training, not a data-center item. Moratorium expires Dec 10, 2026.",
@@ -964,8 +983,8 @@ const COMMUNITIES = [
       },
       {
         date: "2026-12-10", type: "future",
-        label: "⚠ Extended moratorium expires",
-        detail: "The extended moratorium runs out December 10, 2026. Whatever ordinance CWA has drafted by then governs any application for the Andersonville Road site — the same is-it-protection-or-the-appearance-of-protection question tracked at every CWA site."
+        label: "Previous moratorium end date (extension on Dec 10 agenda)",
+        detail: "SUPERSEDED 2026-12-29: Resolution 2026-19 on the Dec 10 Board consent agenda extends it through Mar 11, 2027 (adoption not yet confirmed by minutes). Earlier text: The extended moratorium runs out December 10, 2026. Whatever ordinance CWA has drafted by then governs any application for the Andersonville Road site — the same is-it-protection-or-the-appearance-of-protection question tracked at every CWA site."
       },
       {
         date: "2026-09-22", type: "cwa-action", isNew: true,
@@ -1249,6 +1268,12 @@ const COMMUNITIES = [
     statusLabel: "NON-CWA — DATA CENTER ACTIVITY",
     events: [
       {
+        date: "2026-12-14", type: "protection", isNew: true,
+        label: "Board extends moratorium 5-0 to June 14, 2027; will rewrite draft ordinance",
+        detail: "Board voted 5-0 on Dec 14, 2026 to extend the data center moratorium from Feb 2027 to June 14, 2027, and will rewrite the Planning Commission's draft ordinance itself. State Sen. Ruth Johnson said the draft used only two of the resident committee's 41 recommendations (The Citizen, Dec 19). Vote date inferred from the article's 'Monday'.",
+        source: "https://thecitizenonline.com/articles/news/groveland-extends-moratorium-pc-ordinance-reworked/", sourceLabel: "The Citizen, Dec 19, 2026"
+      },
+      {
         date: "2026-02-01", type: "protection", isNew: true,
         label: "Board approves 5-0 one-year data-center moratorium",
         detail: "Township Board of Trustees votes 5-0 to enact a temporary, one-year moratorium on data centers (expires Feb 2027). Distinct from an earlier, separately-flagged Tri-County Times claim that traced to Tyrone Township — this Groveland-specific Feb 2026 moratorium is independently confirmed via The Citizen. Date approximate (month confirmed, exact day not given in source).",
@@ -1389,6 +1414,12 @@ const COMMUNITIES = [
     statusLabel: "NON-CWA — DATA CENTER ACTIVITY",
     events: [
       {
+        date: "2026-12-16", type: "developer", isNew: true,
+        label: "EGLE preparing modified draft wetland permit for Metrobloks site",
+        detail: "EGLE is preparing a modified draft wetland permit for the Metrobloks site next to Pebble Creek, a Rouge River tributary: 0.45 acre of regulated wetland, 0.68 acre of mitigation credits (Planet Detroit, Dec 16, 2026). No final permit issued. The mayor says Metrobloks has not contacted the city since the Dec 2025 approval. This report gives the building as 217,030 sq ft; the earlier figure here was about 109,700.",
+        source: "https://planetdetroit.org/2026/12/southfield-data-center-wetland-rouge-watershed/", sourceLabel: "Planet Detroit, Dec 16, 2026"
+      },
+      {
         date: "2025-12-15", type: "meeting",
         label: "City Council approves Metrobloks site plan 5-2",
         detail: "After roughly six hours of public comment, Council approved Metrobloks LLC's site plan for a 100 MW, ~109,700 sq ft, two-story data center on ~12.2 vacant acres on Inkster Rd between 11 Mile and I-696. The Planning Commission had recommended it Nov 19, 2025. The city says data centers are permitted by right in the Regional Center (RC) district, so no formal public hearing was required.",
@@ -1514,8 +1545,20 @@ const COMMUNITIES = [
     planner: "Matteo Passalacqua",
     title: "CWA — Planning Consultant, MUP",
     cwaStatus: "active",
-    statusLabel: "CWA — WATCH (no DC activity found)",
+    statusLabel: "CWA: DATA CENTER OVERLAY PENDING",
     events: [
+      {
+        date: "2026-12-03", type: "cwa-action", isNew: true,
+        label: "PC public hearing: Data Center Overlay District (26-003)",
+        detail: "Planning Commission had a public hearing on its Dec 3, 2026 agenda for Zoning Amendment 26-003: a Data Center Overlay District of about 230 acres in the northeast corner near the Mack Industries site, with separation from homes raised from 300 to 500 ft. Outcome not found. Moratorium ends Feb 12, 2027. SUPERSEDES the Sept 2026 entry that found no activity here.",
+        source: "https://dataondatacenters.com/resource/white-lake-township-planning-commission-packet-december-3-2026-public-hearing-on-zoning-ordinance-amendment-26-003-data-centers-data-center-overlay-district", sourceLabel: "White Lake PC packet summary, Dec 3, 2026"
+      },
+      {
+        date: "2027-02-12", type: "future", isNew: true,
+        label: "Data center moratorium ends",
+        detail: "Resolution 26-004 as extended (tracker sourced).",
+        source: "https://dataondatacenters.com/resource/white-lake-township-planning-commission-packet-december-3-2026-public-hearing-on-zoning-ordinance-amendment-26-003-data-centers-data-center-overlay-district", sourceLabel: "White Lake PC packet summary"
+      },
       {
         date: "2026-09-13", type: "community",
         label: "CWA client — no data-center proposal, moratorium, or ordinance found",
@@ -2587,6 +2630,12 @@ const COMMUNITIES = [
     cwaStatus: "none",
     statusLabel: "NON-CWA",
     events: [
+      {
+        date: "2026-12-09", type: "protection", isNew: true,
+        label: "Moratorium extended to at least June 15, 2027",
+        detail: "Board extended the moratorium, due to end Dec 17, 2026, to at least June 15, 2027 while staff write an ordinance (Lake Orion Review, Dec 9). Shown on the report date; exact vote date not found.",
+        source: "https://lakeorionreview.com/articles/news/orion-twp-board-extends-moratorium-on-data-centers/", sourceLabel: "Lake Orion Review, Dec 9, 2026"
+      },
       {
         date: "2026-09-13", type: "community",
         label: "No documented data-center activity",
@@ -3778,10 +3827,11 @@ const OAKLAND = [
         status: "active",
         cwa_flag: true,
         cwa_alumni: false,
-        data_center_case: false,
+        data_center_case: true,
+        data_center_notes: "UPDATE 2026-12-29: Planning Commission had a public hearing on its Dec 3, 2026 agenda for Zoning Amendment 26-003: a Data Center Overlay District of about 230 acres in the northeast corner near the Mack Industries site, with separation from homes raised from 300 to 500 ft. Outcome not found. Moratorium ends Feb 12, 2027.",
         notes: "CWA mentioned in White Lake Township Community Development inter-office memoranda. | Named in 2024-2026 staff report memos.",
         work_history: null,
-        sources: ["White Lake Township planning documents (state cloud storage)"]
+        sources: ["https://dataondatacenters.com/resource/white-lake-township-planning-commission-packet-december-3-2026-public-hearing-on-zoning-ordinance-amendment-26-003-data-centers-data-center-overlay-district", "White Lake Township planning documents (state cloud storage)"]
       },
 {
         id: 22,
@@ -3973,10 +4023,10 @@ const OAKLAND = [
         cwa_flag: false,
         cwa_alumni: false,
         data_center_case: true,
-        data_center_notes: "UPDATED 2026-12-02: STALLED. Metrobloks LLC's 100 MW data center (two stories, ~109,700 sq ft, ~12.2 ac, east side of Inkster Rd between 11 Mile and I-696, on the Farmington Hills line) has no financing and no customer, per Mayor Ken Siver in the Detroit News (Nov 30, 2026). He called it 'in limbo' and 'somewhat in doubt.' The company says it is close to a deal; the mayor says nothing has materialized. Metrobloks has 18 months from the Dec 15, 2025 council vote to submit full building plans (about mid-June 2027, computed, not a published date). History: Planning Commission favorable recommendation Nov 19, 2025; City Council approved the site plan 5-2 on Dec 15, 2025 after ~6 hours of comment. Data centers are a by-right use in the Regional Center (RC) district, so no formal public hearing was required; the plan went to Council only because it triggered a community impact statement. July 20, 2026 joint Council/Planning Commission meeting: Councilwoman Houge asked for a moratorium, Councilman Mandelbaum opposed one, the city administrator compared public concern to 1990s cell-tower fears; no motion, staff told to prepare a data center fact sheet. No moratorium or data center ordinance adopted as of Dec 2, 2026. A resident-run opposition group (~644 members as of Nov 25) wants the site rezoned as a nature preserve. Sources: https://wrif.com/2026/12/02/southfield-data-center-approved-in-2025-lacks-financing-and-customer-mayor-says/ ; https://www.cityofsouthfield.com/sites/default/files/inline-files/pc-min-07202026.pdf ; https://www.cityofsouthfield.com/news/city-southfield-statement-regarding-proposed-data-center ; https://planetdetroit.org/2025/12/southfield-data-center-approval/ | EARLIER NOTE, SUPERSEDED by the 2026-12-02 update: NEW (2026-08-19, cross-referenced from MLive's statewide data center tracking map): developer Metrobloks proposed a 100-megawatt data center on a vacant parcel near I-696. Status: Pending — Southfield city leaders voted to approve plans on Dec. 15, 2025. Source: MLive, Dec 2025 — https://www.mlive.com/news/2025/12/100k-square-foot-data-center-proposed-for-vacant-southfield-parcel-near-i-696.html",
+        data_center_notes: "UPDATE 2026-12-29: EGLE is preparing a modified draft wetland permit for the Metrobloks site next to Pebble Creek, a Rouge River tributary: 0.45 acre of regulated wetland, 0.68 acre of mitigation credits (Planet Detroit, Dec 16, 2026). No final permit issued. The mayor says Metrobloks has not contacted the city since the Dec 2025 approval. This report gives the building as 217,030 sq ft; the earlier figure here was about 109,700. | UPDATED 2026-12-02: STALLED. Metrobloks LLC's 100 MW data center (two stories, ~109,700 sq ft, ~12.2 ac, east side of Inkster Rd between 11 Mile and I-696, on the Farmington Hills line) has no financing and no customer, per Mayor Ken Siver in the Detroit News (Nov 30, 2026). He called it 'in limbo' and 'somewhat in doubt.' The company says it is close to a deal; the mayor says nothing has materialized. Metrobloks has 18 months from the Dec 15, 2025 council vote to submit full building plans (about mid-June 2027, computed, not a published date). History: Planning Commission favorable recommendation Nov 19, 2025; City Council approved the site plan 5-2 on Dec 15, 2025 after ~6 hours of comment. Data centers are a by-right use in the Regional Center (RC) district, so no formal public hearing was required; the plan went to Council only because it triggered a community impact statement. July 20, 2026 joint Council/Planning Commission meeting: Councilwoman Houge asked for a moratorium, Councilman Mandelbaum opposed one, the city administrator compared public concern to 1990s cell-tower fears; no motion, staff told to prepare a data center fact sheet. No moratorium or data center ordinance adopted as of Dec 2, 2026. A resident-run opposition group (~644 members as of Nov 25) wants the site rezoned as a nature preserve. Sources: https://wrif.com/2026/12/02/southfield-data-center-approved-in-2025-lacks-financing-and-customer-mayor-says/ ; https://www.cityofsouthfield.com/sites/default/files/inline-files/pc-min-07202026.pdf ; https://www.cityofsouthfield.com/news/city-southfield-statement-regarding-proposed-data-center ; https://planetdetroit.org/2025/12/southfield-data-center-approval/ | EARLIER NOTE, SUPERSEDED by the 2026-12-02 update: NEW (2026-08-19, cross-referenced from MLive's statewide data center tracking map): developer Metrobloks proposed a 100-megawatt data center on a vacant parcel near I-696. Status: Pending — Southfield city leaders voted to approve plans on Dec. 15, 2025. Source: MLive, Dec 2025 — https://www.mlive.com/news/2025/12/100k-square-foot-data-center-proposed-for-vacant-southfield-parcel-near-i-696.html",
         notes: "Terry Croad has served as Southfield's Director of Planning since 2010. AICP and ASLA credentials. In-house position.",
         work_history: null,
-        sources: ["City of Southfield"]
+        sources: ["https://planetdetroit.org/2026/12/southfield-data-center-wetland-rouge-watershed/", "City of Southfield"]
       },
 {
         id: 60,
@@ -4644,10 +4694,10 @@ const OAKLAND = [
         cwa_flag: false,
         cwa_alumni: false,
         data_center_case: true,
-        data_center_notes: "CORRECTED 2026-09-13 (Oakland County completeness research): the previously-noted Tri-County Times \"data-center moratorium\" claim for Groveland Township traces to an article actually about Tyrone Township, not Groveland \u2014 that specific claim is retracted. FURTHER VERIFIED 2026-09-13 (60-day news sweep): a separate, well-sourced report (The Citizen, Aug 29, 2026) independently confirms Groveland Township DOES have its own genuine data-center moratorium \u2014 Board of Trustees voted 5-0 to enact a one-year moratorium in Feb 2026 (expires Feb 2027), distinct from the earlier misattributed claim. A Groveland Township Residents Advisory Committee (GTRAC, 7 residents) formed April 2026 delivered a 100+-page Data Center Impact Assessment to the Planning Commission Aug 17, 2026, recommending applicant-funded independent studies and a protective ordinance; a joint Planning Commission/Board meeting was expected September 2026.",
+        data_center_notes: "UPDATE 2026-12-29: Board voted 5-0 on Dec 14, 2026 to extend the data center moratorium from Feb 2027 to June 14, 2027, and will rewrite the Planning Commission's draft ordinance itself. State Sen. Ruth Johnson said the draft used only two of the resident committee's 41 recommendations (The Citizen, Dec 19). Vote date inferred from the article's 'Monday'. | CORRECTED 2026-09-13 (Oakland County completeness research): the previously-noted Tri-County Times \"data-center moratorium\" claim for Groveland Township traces to an article actually about Tyrone Township, not Groveland \u2014 that specific claim is retracted. FURTHER VERIFIED 2026-09-13 (60-day news sweep): a separate, well-sourced report (The Citizen, Aug 29, 2026) independently confirms Groveland Township DOES have its own genuine data-center moratorium \u2014 Board of Trustees voted 5-0 to enact a one-year moratorium in Feb 2026 (expires Feb 2027), distinct from the earlier misattributed claim. A Groveland Township Residents Advisory Committee (GTRAC, 7 residents) formed April 2026 delivered a 100+-page Data Center Impact Assessment to the Planning Commission Aug 17, 2026, recommending applicant-funded independent studies and a protective ordinance; a joint Planning Commission/Board meeting was expected September 2026.",
         notes: "(Firm listed as: In-House (Township Staff).)",
         work_history: null,
-        sources: ["https://grovelandmi.gov/departments/"]
+        sources: ["https://thecitizenonline.com/articles/news/groveland-extends-moratorium-pc-ordinance-reworked/", "https://grovelandmi.gov/departments/"]
       },
 {
         id: 317,
@@ -4704,10 +4754,10 @@ const OAKLAND = [
         cwa_flag: false,
         cwa_alumni: false,
         data_center_case: true,
-        data_center_notes: "'Project Flex' is a real ~172-acre, 1.8M sq ft data center proposed by Verrus (a Sidewalk Infrastructure Partners subsidiary backed by Alphabet/StepStone/Ontario Teachers'; CEO Nelson Abramson), which already had preliminary Planning Commission approval (Sept 2025) before the Township's 6-month moratorium on NEW data center projects (enacted Mar 2, 2026 \u2014 explicitly does not apply to Project Flex itself, a clean carve-out for the already-pending application). An active recall petition targets all seven Township trustees (officially tied to an unrelated wage-adjustment vote, though clearly entangled with resident anger over the project). UPDATE 2026-09-13 (a year of developments): the moratorium was extended another 6 months 'in early August 2026,' confirmed by name though the exact date/tally is still unpinned \u2014 this substantiates a previously-unverified debrief claim of an Aug 5 extension vote; that debrief's other two claims (an ethics-policy push, a golf-outing conflict callout) remain uncorroborated. End customer reported as Anthropic. Organized opposition group 'No Data Center Lyon Township' (organizers Craig Kreutzberg, Melisa Noble) has filed FOIA requests; the township's own hired reviewers \u2014 K&S Engineers (noise) and Code Concepts Group (fire code) \u2014 flagged compliance gaps in Verrus's own studies. Verrus has proposed a $10M community-benefits package. A new 120kV transmission line, relocated stormwater pond, and reduced lighting have all been added/adjusted since initial approval; the latest Aug 13, 2026 submission adds an 18-ft acoustic wall. The Sept 14, 2026 Planning Commission meeting was expected to be the final site-plan decision one year after conditional approval, but the Township pulled Project Flex from that agenda after a retrospective piece ran \u2014 status unresolved as of this writing; both sides have signaled possible litigation. FURTHER UPDATED 2026-09-13 (60-day news sweep, re-run directly after the first pass hit a search-budget limit): a fourth application was submitted mid-July 2026 (Aug 24, 2026 PC review anticipated), then a fifth revision Aug 13, 2026. Per a Sept 8, 2026 Livingston Post retrospective (Part II), no litigation has been filed by either side and Verrus now says it favors negotiating with the township over suing. Distinct from the unrelated Lyon Township near Higgins Lake, Roscommon County. Sources: Detroit News (moratorium) \u2014 https://www.detroitnews.com/story/news/local/oakland-county/2026/03/03/as-project-flex-proceeds-lyon-township-hits-pause-on-new-data-centers/88960710007/ ; Detroit News (recall) \u2014 https://www.detroitnews.com/story/news/local/oakland-county/2026/05/06/group-looks-to-recall-lyon-trustees-over-data-center-with-unrelated-language/89929672007/ ; The Livingston Post, 'Project Flex, One Year Later, Part I & II,' Sept 8 2026 \u2014 https://thelivingstonpost.com/project-flex-one-year-later-part-i/ , https://thelivingstonpost.com/project-flex-one-year-later-part-ii/",
+        data_center_notes: "UPDATE 2026-12-29: Residents protested Project Flex at a December Planning Commission meeting though it was not on the agenda, and an effort to recall board members was reported as failed on Dec 17, 2026 (Michigan Gander). The sixth site plan is dated Oct 13, 2026; no vote on it has been found. | 'Project Flex' is a real ~172-acre, 1.8M sq ft data center proposed by Verrus (a Sidewalk Infrastructure Partners subsidiary backed by Alphabet/StepStone/Ontario Teachers'; CEO Nelson Abramson), which already had preliminary Planning Commission approval (Sept 2025) before the Township's 6-month moratorium on NEW data center projects (enacted Mar 2, 2026 \u2014 explicitly does not apply to Project Flex itself, a clean carve-out for the already-pending application). An active recall petition targets all seven Township trustees (officially tied to an unrelated wage-adjustment vote, though clearly entangled with resident anger over the project). UPDATE 2026-09-13 (a year of developments): the moratorium was extended another 6 months 'in early August 2026,' confirmed by name though the exact date/tally is still unpinned \u2014 this substantiates a previously-unverified debrief claim of an Aug 5 extension vote; that debrief's other two claims (an ethics-policy push, a golf-outing conflict callout) remain uncorroborated. End customer reported as Anthropic. Organized opposition group 'No Data Center Lyon Township' (organizers Craig Kreutzberg, Melisa Noble) has filed FOIA requests; the township's own hired reviewers \u2014 K&S Engineers (noise) and Code Concepts Group (fire code) \u2014 flagged compliance gaps in Verrus's own studies. Verrus has proposed a $10M community-benefits package. A new 120kV transmission line, relocated stormwater pond, and reduced lighting have all been added/adjusted since initial approval; the latest Aug 13, 2026 submission adds an 18-ft acoustic wall. The Sept 14, 2026 Planning Commission meeting was expected to be the final site-plan decision one year after conditional approval, but the Township pulled Project Flex from that agenda after a retrospective piece ran \u2014 status unresolved as of this writing; both sides have signaled possible litigation. FURTHER UPDATED 2026-09-13 (60-day news sweep, re-run directly after the first pass hit a search-budget limit): a fourth application was submitted mid-July 2026 (Aug 24, 2026 PC review anticipated), then a fifth revision Aug 13, 2026. Per a Sept 8, 2026 Livingston Post retrospective (Part II), no litigation has been filed by either side and Verrus now says it favors negotiating with the township over suing. Distinct from the unrelated Lyon Township near Higgins Lake, Roscommon County. Sources: Detroit News (moratorium) \u2014 https://www.detroitnews.com/story/news/local/oakland-county/2026/03/03/as-project-flex-proceeds-lyon-township-hits-pause-on-new-data-centers/88960710007/ ; Detroit News (recall) \u2014 https://www.detroitnews.com/story/news/local/oakland-county/2026/05/06/group-looks-to-recall-lyon-trustees-over-data-center-with-unrelated-language/89929672007/ ; The Livingston Post, 'Project Flex, One Year Later, Part I & II,' Sept 8 2026 \u2014 https://thelivingstonpost.com/project-flex-one-year-later-part-i/ , https://thelivingstonpost.com/project-flex-one-year-later-part-ii/",
         notes: "lyontwp.org blocks automated access via robots.txt. Distinct from Lyon Township, Wayne County if one exists on other trackers -- this is Lyon Township, OAKLAND County (Milford/South Lyon area). Anthropic as an end-user is a first for this map -- watch for more Anthropic-linked Michigan sites. | MERGED 2026-09-11: consolidated from a duplicate record (formerly id 1654) found in the statewide duplicate-record audit. | CONFIRMED 2026-09-13 (Oakland County completeness research): McKenna Associates serves as the Township's planning consultant; Patrick Sloan and Brian Keesey are the assigned planners. Note: the Township's retained legal counsel, Rosati Schultz Joppich & Amtsbuechler PC, is the same firm representing the City of Wixom against Wixom Industrial One, LLC in the federal data-center lawsuit tracked elsewhere on this map \u2014 a cross-reference worth watching, not evidence of any impropriety here.",
         work_history: null,
-        sources: ["https://www.lyontwp.org"]
+        sources: ["https://gandernewsroom.com/news/politics/how-many-ai-data-centers-are-planned-in-michigan-we-counted/", "https://www.lyontwp.org"]
       },
 {
         id: 320,
@@ -4763,11 +4813,11 @@ const OAKLAND = [
         status: "active",
         cwa_flag: false,
         cwa_alumni: false,
-        data_center_case: false,
-        data_center_notes: null,
+        data_center_case: true,
+        data_center_notes: "UPDATE 2026-12-29: Board extended the moratorium, due to end Dec 17, 2026, to at least June 15, 2027 while staff write an ordinance (Lake Orion Review, Dec 9).",
         notes: "Department also references an unnamed 'Township Planning Consultant' who attends developer pre-application meetings. (Firm listed as: In-House (Township Staff).) | COORDINATE CORRECTED 2026-09-11 (statewide close-pair audit): moved to Wikipedia infobox township centroid.",
         work_history: null,
-        sources: ["https://www.oriontownship.org/departments/planning___zoning/index.php"]
+        sources: ["https://lakeorionreview.com/articles/news/orion-twp-board-extends-moratorium-on-data-centers/", "https://www.oriontownship.org/departments/planning___zoning/index.php"]
       },
 {
         id: 323,
@@ -4844,10 +4894,10 @@ const OAKLAND = [
         cwa_flag: true,
         cwa_alumni: false,
         data_center_case: true,
-        data_center_notes: "UPDATED 2026-08-24 — MAJOR: (1) PLANNER FLIP TO CWA, mid-fight: Jan 12, 2026 special meeting approved a Carlisle/Wortman consulting agreement to run Building Department functions; then Mar 12, 2026 the board voted 7-0 to TERMINATE Giffels Webster and hire Carlisle/Wortman as planning consultant — Ben Carlisle presented personally, citing CWA experience with 'gravel mining and data centers'; Megan Masson-Minock (same CWA principal as Berkley) proposed as primary consultant; Supervisor Ric Davis championed the switch on rural-character/retainer-cost grounds. This happened with a data center moratorium, documented developer interest, AND the Levy mine application all pending. (2) MORATORIUM: 180-day data center moratorium passed early Jan 2026 (Detroit News 1/7/26; adoption meeting likely Dec 2025 — original resolution number still needed); Resolution 2026-09 (July 9, 2026) amends and EXTENDS it through Dec 10, 2026, with a revised draft ordinance to the PC and a possible August public hearing. (3) DEVELOPER INTEREST: pre-moratorium meetings with developers interested in an ~80-84 acre site off Andersonville Rd (Planet Detroit); township resident-Q&A page concedes 'a general inquiry, not a formal application'; township has NO municipal water/sewer. (4) Aug 25, 2026 PC agenda: 'Draft Data Center Zoning Ordinance Amendments' (old business) + Sheetz Final Site Plan (8500 Dixie Hwy) + Levy mine updates, all same night; the 30MB+ packet holds the draft ordinance — CHECK IT FOR CWA HRDF TEMPLATE FINGERPRINTS. UPDATE 2026-09-10 (sweep): Supervisor Ric Davis reported (Aug 26-27) the Andersonville Rd/White Lake Rd parcel owner previously eyed for data-center use now intends a 'high-end storage and office building' instead — that specific site appears off the table. Separately, the township received an Aug 18 resident letter urging stronger groundwater-protection language be added to the CWA draft ordinance (which covers both data centers and mining). (5) Separate fight: Burroughs Materials Co. (Levy-affiliated) 304-acre sand/gravel mine (244 ac Springfield + 60 ac Rose Twp) at 6651 Ormond Rd, wet-process, ~20 yrs, opposed by residents since mid-2025; preliminary site-plan review 5/19/25 was by then-planner Giffels Webster. Sources: https://www.springfield-twp.us/departments/clerk/minutes.php ; https://cms1files.revize.com/springfieldtwp/Minutes_TB_3-12-2026-FINAL.pdf (planner flip) ; https://cms1files.revize.com/springfieldtwp/July%202026%20-%20FINAL.pdf (Res 2026-09 extension) ; https://cms1files.revize.com/springfieldtwp/PC_Agenda_August_2026.pdf ; https://planetdetroit.org/2026/01/data-center-moratorium-northville/ ; https://www.springfield-twp.us/departments/supervisor/resident_questions.php ; https://www.sierraclub.org/michigan/southeast-michigan/blog/2025/09/springfield-twp-opposition-proposed-levy-burroughs-gravel",
+        data_center_notes: "UPDATE 2026-12-29: The first public hearing on the CWA-drafted data center and High Resource Demand Facility amendments was on the Planning Commission's Dec 15, 2026 agenda; outcome not posted. Resolution 2026-19, extending the moratorium through Mar 11, 2027, was on the Dec 10 Board consent agenda; adoption not yet confirmed by minutes. | UPDATED 2026-08-24 — MAJOR: (1) PLANNER FLIP TO CWA, mid-fight: Jan 12, 2026 special meeting approved a Carlisle/Wortman consulting agreement to run Building Department functions; then Mar 12, 2026 the board voted 7-0 to TERMINATE Giffels Webster and hire Carlisle/Wortman as planning consultant — Ben Carlisle presented personally, citing CWA experience with 'gravel mining and data centers'; Megan Masson-Minock (same CWA principal as Berkley) proposed as primary consultant; Supervisor Ric Davis championed the switch on rural-character/retainer-cost grounds. This happened with a data center moratorium, documented developer interest, AND the Levy mine application all pending. (2) MORATORIUM: 180-day data center moratorium passed early Jan 2026 (Detroit News 1/7/26; adoption meeting likely Dec 2025 — original resolution number still needed); Resolution 2026-09 (July 9, 2026) amends and EXTENDS it through Dec 10, 2026, with a revised draft ordinance to the PC and a possible August public hearing. (3) DEVELOPER INTEREST: pre-moratorium meetings with developers interested in an ~80-84 acre site off Andersonville Rd (Planet Detroit); township resident-Q&A page concedes 'a general inquiry, not a formal application'; township has NO municipal water/sewer. (4) Aug 25, 2026 PC agenda: 'Draft Data Center Zoning Ordinance Amendments' (old business) + Sheetz Final Site Plan (8500 Dixie Hwy) + Levy mine updates, all same night; the 30MB+ packet holds the draft ordinance — CHECK IT FOR CWA HRDF TEMPLATE FINGERPRINTS. UPDATE 2026-09-10 (sweep): Supervisor Ric Davis reported (Aug 26-27) the Andersonville Rd/White Lake Rd parcel owner previously eyed for data-center use now intends a 'high-end storage and office building' instead — that specific site appears off the table. Separately, the township received an Aug 18 resident letter urging stronger groundwater-protection language be added to the CWA draft ordinance (which covers both data centers and mining). (5) Separate fight: Burroughs Materials Co. (Levy-affiliated) 304-acre sand/gravel mine (244 ac Springfield + 60 ac Rose Twp) at 6651 Ormond Rd, wet-process, ~20 yrs, opposed by residents since mid-2025; preliminary site-plan review 5/19/25 was by then-planner Giffels Webster. Sources: https://www.springfield-twp.us/departments/clerk/minutes.php ; https://cms1files.revize.com/springfieldtwp/Minutes_TB_3-12-2026-FINAL.pdf (planner flip) ; https://cms1files.revize.com/springfieldtwp/July%202026%20-%20FINAL.pdf (Res 2026-09 extension) ; https://cms1files.revize.com/springfieldtwp/PC_Agenda_August_2026.pdf ; https://planetdetroit.org/2026/01/data-center-moratorium-northville/ ; https://www.springfield-twp.us/departments/supervisor/resident_questions.php ; https://www.sierraclub.org/michigan/southeast-michigan/blog/2025/09/springfield-twp-opposition-proposed-levy-burroughs-gravel",
         notes: "Planner confirmed via Mar 12, 2026 board minutes (7-0 vote replacing Giffels Webster with CWA); CWA also took over Building Dept functions Jan 12, 2026. Full minutes archive is public at springfield-twp.us/departments/clerk/minutes.php (revize CMS).",
         work_history: null,
-        sources: ["https://www.springfield-twp.us/"]
+        sources: ["https://okoenv.com/documents/2026/12/springfield-township-planning-commission-meeting-agenda-with-data-center-ordinance-amendments-december-15-2026.pdf/", "https://www.springfield-twp.us/"]
       },
 {
         id: 1649,

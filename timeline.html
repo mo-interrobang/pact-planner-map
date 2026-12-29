@@ -483,7 +483,7 @@ body {
   <nav class="site-nav" aria-label="Site"><a href="index.html">Planner Map</a><a href="oakland.html">Oakland County</a><a class="here" aria-current="page" href="timeline.html">CWA Pattern Timeline</a><a href="cwa-full-timeline.html">Full CWA Timeline</a><a href="cross-municipality-patterns.html">Metro Detroit Connections</a><a href="developers.html">Developer Tracker</a><a href="weakness.html">Risk Index</a></nav>
   <h1>CWA Pattern — Michigan Communities vs. Data Center Developers <span class="cwa-badge">CARLISLE/WORTMAN ASSOCIATES</span></h1>
   <p class="subtitle">When each community was approached, who CWA placed as planner, and how each case unfolded. Hover events for full detail — click a dot to pin the card open and follow its source link.</p>
-  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-12-05 (FOIA cross-check: Allen Park pre-application meeting, roadmap and approval-first motions; Berlin planner emails; see the Full CWA Timeline page); earlier: Allen Park moratorium end date confirmed June 9, 2027; Dec 3 PC added; Superior Ord. 206 adoption and Pittsfield copy-paste slips; Wixom Table 2 correction). Earlier, Nov 30: (Oracle co-CEO comments on Saline rollout; Romulus Nov 9 moratorium added; Lenox Dec 4 hearing time). Earlier, Nov 29: (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
+  <div style="font-size:9px;color:var(--text-3);margin-top:6px;letter-spacing:0.04em;">Updated 2026-12-29 (Saline state tax break; Ypsilanti Twp legal fund; Lenox hearing moved to February; Howell Twp overlay hearing Jan 26; City of Saline extension vote Jan 11); 2026-12-05 (FOIA cross-check: Allen Park pre-application meeting, roadmap and approval-first motions; Berlin planner emails; see the Full CWA Timeline page); earlier: Allen Park moratorium end date confirmed June 9, 2027; Dec 3 PC added; Superior Ord. 206 adoption and Pittsfield copy-paste slips; Wixom Table 2 correction). Earlier, Nov 30: (Oracle co-CEO comments on Saline rollout; Romulus Nov 9 moratorium added; Lenox Dec 4 hearing time). Earlier, Nov 29: (Berkley ordinance adopted; Lenox injunction denied, Dec 4 hearing; Howell Nov 17 hearing; U-M Regents vote; Saline STC. Earlier, Nov 22: Lenox Township: Nov 16 rezoning hearing confirmed cancelled by court order, new Dec 4 PC meeting posted, separate HRDF ordinance item on Nov 23 agenda). Merged with the Auerbach Line; Wixom, Troy and Berkley now sync from the Oakland County page; Romulus and Lenox Township lanes added; Allen Park brought through Sept 8. New entries are marked <span class="tt-new-badge" style="margin:0 4px;">NEW</span></div>
 </div>
 
 <div class="view-switch" role="tablist" aria-label="Timeline view">
@@ -633,6 +633,15 @@ const COMMUNITIES = [
   "cwaStatus": "terminated",
   "statusLabel": "TERMINATED",
   "events": [
+   {
+    "date": "2026-12-15",
+    "type": "legal",
+    "isNew": true,
+    "label": "State Tax Commission approves 50% abatement, unanimous",
+    "detail": "STATE TAX BREAK APPROVED. The State Tax Commission voted unanimously on Dec 15, 2026 to approve a 50% property tax abatement for the $43.1B Oracle/OpenAI data center, plus a $188.7M state education tax break (WXYZ). Reports differ on the length: 14 years (WXYZ) or 12 years (Michigan Gander). Separately, EGLE approved the wastewater discharge permit to the Saline River (WEMU, Dec 3); opponents had 60 days to contest it.",
+    "source": "https://www.wxyz.com/news/saline-township-residents-frustrated-after-state-approves-major-tax-break-for-43-billion-data-center",
+    "sourceLabel": "WXYZ, Dec 16, 2026"
+   },
    {
     "date": "2026-11-16",
     "type": "legal",
@@ -1042,8 +1051,8 @@ const COMMUNITIES = [
    {
     "date": "2026-12-09",
     "type": "future",
-    "label": "⚠ Emergency moratorium (Ordinance #04-2026E) expires",
-    "detail": "The 6-month emergency moratorium adopted June 9, 2026 runs to approximately Dec 9, 2026 absent extension. The permanent HRDF ordinance (Sec. 52-913) needs to be adopted before this date, or the regulatory gap reopens — and Solstice's frozen ZBA appeal could become live again once the moratorium that's blocking it lapses."
+    "label": "Original moratorium end date (since extended to June 9, 2027)",
+    "detail": "SUPERSEDED: Council extended the moratorium Nov 10, 2026; it now runs through June 9, 2027. Earlier text: The 6-month emergency moratorium adopted June 9, 2026 runs to approximately Dec 9, 2026 absent extension. The permanent HRDF ordinance (Sec. 52-913) needs to be adopted before this date, or the regulatory gap reopens — and Solstice's frozen ZBA appeal could become live again once the moratorium that's blocking it lapses."
    },
    {
     "date": "2026-04-21",
@@ -1080,6 +1089,15 @@ const COMMUNITIES = [
   "cwaStatus": "active",
   "statusLabel": "ACTIVE — CWA PRESIDENT",
   "events": [
+   {
+    "date": "2026-12-15",
+    "type": "legal",
+    "isNew": true,
+    "label": "Board sets aside $600,000 to challenge U-M computing center",
+    "detail": "Board approved $600,000 on Dec 15, 2026, within its 2027 budget, for a legal challenge to the U-M/Los Alamos computing center, plus a letter of intent to retain Carson Fischer alongside township attorney Doug Winters (MLive via Yahoo, Dec 28). A resident donation fund for the case was also approved. No suit filed yet. U-M construction expected to start in late 2027.",
+    "source": "https://www.yahoo.com/news/us/articles/michigan-township-vows-everything-legally-183149939.html",
+    "sourceLabel": "Yahoo/MLive, Dec 28, 2026"
+   },
    {
     "date": "2024-12-01",
     "type": "developer",
@@ -1500,6 +1518,15 @@ const COMMUNITIES = [
   "statusLabel": "ACTIVE — CWA PRESIDENT",
   "events": [
    {
+    "date": "2027-01-11",
+    "type": "future",
+    "isNew": true,
+    "label": "Council vote on 90-day moratorium extension",
+    "detail": "City Council is to vote Jan 11, 2027 on a 90-day extension of its data center moratorium, which expires Jan 12.",
+    "source": "https://dataondatacenters.com/resource/saline-discusses-data-center-moratorium-extension-2",
+    "sourceLabel": "Data on Data Centers summary, Dec 22, 2026"
+   },
+   {
     "date": "2025-12-01",
     "type": "developer",
     "label": "Fortune 100 companies contact Mayor about data center development",
@@ -1833,6 +1860,15 @@ const COMMUNITIES = [
   "statusLabel": "ACTIVE",
   "events": [
    {
+    "date": "2026-12-21",
+    "type": "legal",
+    "isNew": true,
+    "label": "Rezoning hearing postponed to February 2027",
+    "detail": "REZONING HEARING MOVED TO FEBRUARY 2027. A second restraining order stopped the Dec 4 hearing over improper notice. At the Dec 21 Planning Commission meeting, members deadlocked 3-3 three times, then voted unanimously to postpone the 1,402-acre hearing to February; the application is to be formally accepted in January (MLive). A motion to set a hearing on the township's own data center ordinance (Sec. 719.744) reportedly failed 3-3 (AI-generated meeting summary; check against minutes).",
+    "source": "https://www.mlive.com/business/2026/12/1400-acre-rezoning-in-michigan-township-delayed-as-data-center-concern-persists.html",
+    "sourceLabel": "MLive, Dec 2026"
+   },
+   {
     "date": "2026-11-22",
     "type": "legal",
     "isNew": true,
@@ -1913,8 +1949,8 @@ const COMMUNITIES = [
     "date": "2026-12-04",
     "type": "future",
     "isNew": true,
-    "label": "Special PC meeting, 6 PM: 1,402-acre rezoning hearing",
-    "detail": "Rescheduled hearing on the Lenox and Chesterfield Economic Development Alliance LLC rezoning (concept: 10 buildings ~200k sq ft each plus a substation; end user unnamed).",
+    "label": "Dec 4 rezoning hearing blocked by second court order",
+    "detail": "UPDATE 2026-12-29: did not happen. Judge Servitto granted a second restraining order Dec 2 over improper notice and denied reconsideration Dec 4. Earlier text: Rescheduled hearing on the Lenox and Chesterfield Economic Development Alliance LLC rezoning (concept: 10 buildings ~200k sq ft each plus a substation; end user unnamed).",
     "source": "https://www.lenox-mi.gov/AgendaCenter/ViewFile/Agenda/_12042026-809"
    }
   ]
@@ -1927,6 +1963,15 @@ const COMMUNITIES = [
   "cwaStatus": "active",
   "statusLabel": "ACTIVE",
   "events": [
+   {
+    "date": "2027-01-26",
+    "type": "future",
+    "isNew": true,
+    "label": "PC public hearing on data center overlay district",
+    "detail": "New overlay proposal would make 124 parcels around I-96 and M-59, including the outlet mall, the township's only zone for stand-alone data centers. Planning Commission public hearing Jan 26, 2027; written comments due Jan 20 (Livingston Post, Dec 23).",
+    "source": "https://thelivingstonpost.com/howell-township-proposes-data-center-district-that-includes-outlet-mall/",
+    "sourceLabel": "Livingston Post, Dec 23, 2026"
+   },
    {
     "date": "2025-09-23",
     "type": "community",
@@ -2094,7 +2139,7 @@ function xPath(cx, cy, r) {
 // ─────────────────────────────────────────────
 const activeTypes = new Set(Object.keys(TYPES));
 const LANE_H = 148;
-const TODAY = '2026-12-05';
+const TODAY = '2026-12-29';
 
 // ─────────────────────────────────────────────
 //  LEGEND
